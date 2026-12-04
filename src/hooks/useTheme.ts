@@ -2,14 +2,14 @@ import { useCallback, useEffect, useState } from 'react';
 
 export type Theme = 'dark' | 'light';
 
-const STORAGE_KEY = 'erick-portfolio-theme';
+const STORAGE_KEY = 'erick-portfolio-theme-v2';
 
 export function useTheme() {
   const [theme, setTheme] = useState<Theme>(() => {
-    if (typeof window === 'undefined') return 'dark';
+    if (typeof window === 'undefined') return 'light';
     const stored = window.localStorage.getItem(STORAGE_KEY) as Theme | null;
     if (stored === 'dark' || stored === 'light') return stored;
-    return 'dark';
+    return 'light';
   });
 
   useEffect(() => {
@@ -19,6 +19,15 @@ export function useTheme() {
     } else {
       root.classList.remove('dark');
     }
+
+    const themeColorMeta = document.querySelector('meta[name="theme-color"]');
+    if (themeColorMeta) {
+      themeColorMeta.setAttribute(
+        'content',
+        theme === 'dark' ? '#09090b' : '#ffffff',
+      );
+    }
+
     window.localStorage.setItem(STORAGE_KEY, theme);
   }, [theme]);
 
