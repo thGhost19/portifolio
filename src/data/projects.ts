@@ -54,6 +54,31 @@ export const PROJECTS: ProjectItem[] = [
     accent: 'emerald',
   },
   {
+    id: 'aura-odontologia',
+    slug: 'aura-odontologia',
+    title: 'Aura Odontologia',
+    client: 'Clínica Boutique de Odontologia Estética',
+    year: '2026',
+    category: 'web',
+    featured: true,
+    status: 'live',
+    summary:
+      'Site institucional e de conversão para clínica boutique de odontologia estética, combinando design editorial sofisticado, animações fluidas e jornada direta para agendamento de avaliações.',
+    challenge:
+      'Transmitir sofisticação clínica, confiança e autoridade estética já nos primeiros segundos, mantendo leveza no carregamento e clareza nos canais de agendamento no celular.',
+    solution:
+      'Interface de alta precisão em React, TypeScript, Tailwind CSS e Framer Motion com hierarquia visual editorial, micro-interações 60fps e arquitetura mobile-first focada em conversão.',
+    tags: ['React', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'UI/UX'],
+    liveUrl: 'https://aura-odontologia-chi.vercel.app',
+    repoUrl: 'https://github.com/thGhost19/aura-odontologia',
+    metrics: [
+      { label: 'Design', value: 'Editorial UI' },
+      { label: 'Animações', value: '60fps' },
+      { label: 'Mobile-First', value: '100%' },
+    ],
+    accent: 'sky',
+  },
+  {
     id: 'os-management-slot',
     slug: 'sistema-gestao-os',
     title: 'Sistema de Gestão de Ordens de Serviço (OS)',

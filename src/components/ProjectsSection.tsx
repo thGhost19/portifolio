@@ -11,6 +11,7 @@ import {
   ArrowUpRight,
   ExternalLink,
   FolderGit2,
+  Github,
   Monitor,
   Smartphone,
 } from 'lucide-react';
@@ -133,17 +134,32 @@ function FeaturedProjectShowcase({ project }: { project: ProjectItem }) {
                 ))}
               </div>
 
-              {project.liveUrl && (
-                <a
-                  href={project.liveUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group mt-6 inline-flex h-11 w-full items-center justify-center gap-2 rounded-xl bg-zinc-950 px-5 text-sm font-medium text-white transition-all hover:bg-zinc-800 active:scale-[0.97] dark:bg-zinc-100 dark:text-zinc-950 dark:hover:bg-white"
-                >
-                  <span>Visitar Site ao Vivo</span>
-                  <ArrowUpRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                </a>
-              )}
+              <div className="mt-6 flex flex-col gap-2.5 sm:flex-row">
+                {project.liveUrl && (
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group inline-flex h-11 flex-1 items-center justify-center gap-2 rounded-xl bg-zinc-950 px-5 text-sm font-medium text-white transition-all hover:bg-zinc-800 active:scale-[0.97] dark:bg-zinc-100 dark:text-zinc-950 dark:hover:bg-white"
+                  >
+                    <span>Visitar Site ao Vivo</span>
+                    <ArrowUpRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  </a>
+                )}
+
+                {project.repoUrl && (
+                  <a
+                    href={project.repoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Ver código-fonte de ${project.title} no GitHub`}
+                    className="inline-flex h-11 items-center justify-center gap-2 rounded-xl border border-zinc-200 bg-white px-4 text-sm font-medium text-zinc-900 transition-all hover:border-zinc-300 hover:bg-zinc-50 active:scale-[0.97] dark:border-white/10 dark:bg-zinc-900 dark:text-zinc-100 dark:hover:border-white/20"
+                  >
+                    <Github className="h-4 w-4" />
+                    <span>Código</span>
+                  </a>
+                )}
+              </div>
             </div>
           </div>
 
@@ -157,7 +173,9 @@ function FeaturedProjectShowcase({ project }: { project: ProjectItem }) {
                   <span className="h-2.5 w-2.5 rounded-full bg-zinc-300 dark:bg-zinc-700" />
                 </span>
                 <span className="max-w-[180px] truncate rounded-md border border-zinc-200 bg-white px-2.5 py-0.5 text-[11px] text-zinc-600 sm:ml-1 sm:max-w-xs dark:border-white/10 dark:bg-zinc-900 dark:text-zinc-300">
-                  bemviver-livid.vercel.app
+                  {project.liveUrl
+                    ? project.liveUrl.replace(/^https?:\/\//, '').replace(/\/$/, '')
+                    : project.slug}
                 </span>
               </div>
 
@@ -183,7 +201,7 @@ function FeaturedProjectShowcase({ project }: { project: ProjectItem }) {
                     >
                       {active && (
                         <motion.span
-                          layoutId="preview-device"
+                          layoutId={`preview-device-${project.id}`}
                           transition={SPRING_LAYOUT}
                           className="absolute inset-0 rounded-md bg-zinc-100 dark:bg-white/10"
                         />
@@ -338,7 +356,7 @@ export function ProjectsSection() {
       ? PROJECTS
       : PROJECTS.filter((project) => project.category === selectedCategory);
 
-  const featuredProject = filteredProjects.find((p) => p.featured);
+  const featuredProjects = filteredProjects.filter((p) => p.featured);
   const secondaryProjects = filteredProjects.filter((p) => !p.featured);
 
   return (
@@ -407,7 +425,9 @@ export function ProjectsSection() {
         </div>
 
         <div className="mt-8 space-y-6 sm:mt-10">
-          {featuredProject && <FeaturedProjectShowcase project={featuredProject} />}
+          {featuredProjects.map((project) => (
+            <FeaturedProjectShowcase key={project.id} project={project} />
+          ))}
 
           <AnimatePresence mode="popLayout">
             {secondaryProjects.length > 0 && (
