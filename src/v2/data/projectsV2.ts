@@ -51,6 +51,29 @@ export const PROJECTS_V2: ProjectItemV2[] = [
     ],
   },
   {
+    id: 'agendamento-clinicas',
+    slug: 'agendamento-clinicas-whatsapp-ia',
+    title: 'Agendamento Inteligente para Clínicas',
+    client: 'Concierge WhatsApp com IA & Agenda da Recepção',
+    year: '2026',
+    categories: ['clinics', 'systems'],
+    featured: true,
+    badgeLabel: 'Automação & IA ao Vivo',
+    summary:
+      'Experiência interativa de atendimento automatizado com IA no WhatsApp integrado em tempo real à agenda da recepção — qualifica pacientes, sugere horários livres e confirma consultas 24h por dia.',
+    challenge:
+      'Clínicas perdem pacientes quando o WhatsApp demora para responder fora do horário comercial ou quando a recepção fica sobrecarregada confirmando horários manualmente.',
+    solution:
+      'Assistente inteligente treinado para conversar de forma natural, consultar disponibilidade em tempo real e registrar agendamentos direto no painel da recepção sem fricção.',
+    tags: ['Automação WhatsApp', 'Atendimento com IA', 'Agenda em Tempo Real', 'Clínicas'],
+    liveUrl: 'https://agendamentoclinicas.vercel.app/',
+    metrics: [
+      { label: 'Atendimento', value: '24/7 com IA' },
+      { label: 'Sincronização', value: 'Tempo Real' },
+      { label: 'Experiência', value: 'Desktop & Mobile' },
+    ],
+  },
+  {
     id: 'bem-viver',
     slug: 'bem-viver-lar-de-idosos',
     title: 'Bem Viver — Lar de Idosos',
