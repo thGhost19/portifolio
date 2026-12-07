@@ -14,8 +14,16 @@ import { Toast, type ToastMessage } from './components/Toast';
 import { NAV_ITEMS, PROFILE } from './data/portfolio';
 import { useCopyToClipboard } from './hooks/useCopyToClipboard';
 import { useTheme } from './hooks/useTheme';
+import { V2Page } from './v2/V2Page';
 
-export function App() {
+function isV2Route(): boolean {
+  if (typeof window === 'undefined') return false;
+  const normalizedPath = window.location.pathname.replace(/\/+$/, '').toLowerCase();
+  const normalizedHash = window.location.hash.replace(/^#\/?/, '').toLowerCase();
+  return normalizedPath === '/v2' || normalizedHash === 'v2';
+}
+
+function HomePage() {
   const { theme, toggleTheme } = useTheme();
   const { copiedText, copy } = useCopyToClipboard(2600);
   const [activeSection, setActiveSection] = useState<string>('hero');
@@ -129,6 +137,25 @@ export function App() {
       </div>
     </MotionConfig>
   );
+}
+
+export function App() {
+  const [showV2, setShowV2] = useState<boolean>(isV2Route);
+
+  useEffect(() => {
+    const handleLocationChange = () => {
+      setShowV2(isV2Route());
+    };
+
+    window.addEventListener('popstate', handleLocationChange);
+    window.addEventListener('hashchange', handleLocationChange);
+    return () => {
+      window.removeEventListener('popstate', handleLocationChange);
+      window.removeEventListener('hashchange', handleLocationChange);
+    };
+  }, []);
+
+  return showV2 ? <V2Page /> : <HomePage />;
 }
 
 export default App;
