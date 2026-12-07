@@ -192,8 +192,8 @@ export const SOCIAL_LINKS: SocialLink[] = [
   {
     id: 'linkedin',
     label: 'LinkedIn',
-    handle: 'in/erick-vinicius',
-    href: 'https://www.linkedin.com/',
+    handle: 'in/erickvsalmeida',
+    href: 'https://www.linkedin.com/in/erickvsalmeida',
   },
   {
     id: 'email',
