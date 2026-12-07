@@ -121,10 +121,10 @@ function FeaturedProjectShowcaseV2({ project }: { project: ProjectItemV2 }) {
             </div>
 
             <div className="mt-6 border-t border-zinc-100 pt-6 dark:border-white/[0.07]">
-              <div className="grid grid-cols-3 gap-3">
+              <div className="grid grid-cols-3 gap-3 text-center">
                 {project.metrics.map((metric) => (
-                  <div key={metric.label}>
-                    <p className="font-mono text-sm font-semibold text-zinc-950 dark:text-zinc-50">
+                  <div key={metric.label} className="flex flex-col items-center">
+                    <p className="font-mono text-xs font-semibold text-zinc-950 sm:text-sm dark:text-zinc-50">
                       {metric.value}
                     </p>
                     <p className="text-[11px] text-zinc-500 dark:text-zinc-400">
@@ -361,7 +361,7 @@ export function ProjectsSectionV2() {
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-zinc-600 sm:text-base dark:text-zinc-400">
               Sites e sistemas criados sob medida para gerar credibilidade imediata,
-              facilitar o contato pelo celular e profissionalizar a operação.
+              oferecer navegação impecável no computador e no celular e profissionalizar a operação.
             </p>
           </motion.div>
 

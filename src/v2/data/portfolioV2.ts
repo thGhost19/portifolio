@@ -45,7 +45,7 @@ export const PROFILE_V2 = {
     'em clientes todos os dias.',
   ] as const,
   summary:
-    'Desenvolvo sites institucionais, páginas de conversão e sistemas sob medida para clínicas, escritórios e empresas que precisam transmitir confiança imediata e multiplicar agendamentos no WhatsApp.',
+    'Desenvolvo sites institucionais, páginas de conversão e sistemas sob medida para clínicas, escritórios e empresas que precisam transmitir confiança imediata — no computador e no celular — e multiplicar agendamentos no WhatsApp.',
   status: 'Agenda aberta para novos projetos',
   location: 'Caxias do Sul · Atendimento Nacional',
   photoSubtitle: 'Caxias do Sul · Atendimento Nacional',
@@ -55,7 +55,7 @@ export const PROFILE_V2 = {
   avatarUrl: '/profile.jpeg',
   highlights: [
     { value: 'Design Sob Medida', label: 'Identidade exclusiva & autoridade' },
-    { value: '100% Mobile', label: 'Perfeito em qualquer celular' },
+    { value: 'Desktop & Mobile', label: 'Perfeito em computador, tablet e celular' },
     { value: 'Velocidade Máxima', label: 'Carregamento instantâneo' },
     { value: 'Foco em Conversão', label: 'Jornada direta para o WhatsApp' },
   ],
@@ -64,7 +64,7 @@ export const PROFILE_V2 = {
 export const KINETIC_TOKENS_V2 = [
   'SITES INSTITUCIONAIS PREMIUM',
   'LANDING PAGES DE ALTA CONVERSÃO',
-  'DESIGN RESPONSIVO MOBILE-FIRST',
+  'EXPERIÊNCIA DESKTOP & MOBILE',
   'OTIMIZAÇÃO GOOGLE & SEO LOCAL',
   'INTEGRAÇÃO DIRETA COM WHATSAPP',
   'AUTOMAÇÃO DE ATENDIMENTO COM IA',
@@ -87,10 +87,10 @@ export const EXPERTISE_PILLARS_V2: ExpertisePillarV2[] = [
     title: 'Sites Institucionais & Landing Pages',
     subtitle: 'Sites & Identidade Digital',
     description:
-      'Criação de sites exclusivos para clínicas, escritórios e empresas que precisam passar credibilidade imediata e facilitar o contato do cliente pelo celular.',
+      'Criação de sites exclusivos para clínicas, escritórios e empresas que precisam passar credibilidade imediata e facilitar o contato do cliente no computador e no celular.',
     metrics: [
       { label: 'Nota de Velocidade', value: '98+' },
-      { label: 'Adaptado ao Celular', value: '100%' },
+      { label: 'Desktop & Mobile', value: '100%' },
     ],
     capabilities: [
       'Design Editorial Sob Medida',
@@ -145,7 +145,7 @@ export const DIFFERENTIALS_V2: DifferentialCategoryV2[] = [
       'Estética editorial que posiciona sua marca no topo e gera confiança antes mesmo do primeiro contato.',
     items: [
       { name: 'Interfaces Exclusivas', benefit: 'Visual sob medida, zero template pronto' },
-      { name: 'Mobile-First Real', benefit: 'Navegação impecável com uma mão' },
+      { name: 'Desktop & Mobile', benefit: 'Layout impecável em monitores, tablets e celulares' },
       { name: 'Animações Fluidas', benefit: 'Sensação de sofisticação e cuidado' },
       { name: 'Acessibilidade', benefit: 'Leitura confortável para qualquer público' },
       { name: 'Identidade Visual', benefit: 'Tipografia e contraste de alto padrão' },
@@ -158,7 +158,7 @@ export const DIFFERENTIALS_V2: DifferentialCategoryV2[] = [
     description:
       'Estrutura pensada para carregar em segundos e posicionar sua empresa nas buscas locais.',
     items: [
-      { name: 'Velocidade Extrema', benefit: 'Abertura quase instantânea no 4G/5G' },
+      { name: 'Velocidade Extrema', benefit: 'Abertura quase instantânea em qualquer dispositivo' },
       { name: 'SEO Técnico Local', benefit: 'Pronto para ser encontrado no Google' },
       { name: 'Hospedagem Cloud AWS', benefit: 'Estabilidade e escala sem quedas' },
       { name: 'Certificado SSL/HTTPS', benefit: 'Cadeado de segurança e credibilidade' },

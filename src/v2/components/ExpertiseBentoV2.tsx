@@ -30,17 +30,17 @@ import {
 } from '../../lib/motion';
 import { SpotlightCard } from '../../components/SpotlightCard';
 
-const SITE_MODES = ['Marca', 'Celular', 'Google'] as const;
+const SITE_MODES = ['Marca', 'Telas', 'Google'] as const;
 type SiteMode = (typeof SITE_MODES)[number];
 
 const SITE_MODE_DETAILS: Record<SiteMode, { spec: string; metric: string }> = {
   Marca: { spec: 'Visual exclusivo alinhado ao seu posicionamento', metric: 'Autoridade' },
-  Celular: { spec: 'Leitura limpa e botão de WhatsApp sempre à mão', metric: '100% Mobile' },
+  Telas: { spec: 'Layout impecável no computador, tablet e celular', metric: 'Desktop & Mobile' },
   Google: { spec: 'Estrutura otimizada para buscas da sua região', metric: 'SEO Local' },
 };
 
 function SitesMicroDemoV2() {
-  const [mode, setMode] = useState<SiteMode>('Celular');
+  const [mode, setMode] = useState<SiteMode>('Telas');
 
   return (
     <div className="mt-6 rounded-xl border border-zinc-200 bg-zinc-50/90 p-3.5 dark:border-white/10 dark:bg-zinc-950/80">
@@ -261,9 +261,9 @@ function PillarCardContentV2({
         {pillar.id === 'cloud' && <ReliabilityMicroDemoV2 />}
         {pillar.id === 'automation' && <AutomationMicroDemoV2 />}
 
-        <div className="mt-4 grid grid-cols-2 gap-3 border-t border-zinc-100 pt-4 dark:border-white/[0.07]">
+        <div className="mt-4 grid grid-cols-2 gap-3 border-t border-zinc-100 pt-4 text-center dark:border-white/[0.07]">
           {pillar.metrics.map((metric) => (
-            <div key={metric.label}>
+            <div key={metric.label} className="flex flex-col items-center">
               <p className="font-mono text-sm font-semibold text-zinc-950 dark:text-zinc-100">
                 {metric.value}
               </p>

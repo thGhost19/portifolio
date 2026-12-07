@@ -289,12 +289,12 @@ export function HeroV2({ isContactCopied, onCopyContact }: HeroV2Props) {
           {PROFILE_V2.highlights.map((item) => (
             <div
               key={item.value}
-              className="bg-white px-4 py-3.5 sm:px-5 sm:py-5 dark:bg-zinc-950"
+              className="flex flex-col items-center justify-center bg-white px-4 py-4 text-center sm:px-5 sm:py-5 dark:bg-zinc-950"
             >
               <p className="font-mono text-sm font-semibold text-zinc-950 sm:text-base dark:text-zinc-50">
                 {item.value}
               </p>
-              <p className="mt-0.5 text-[11px] text-zinc-500 sm:mt-1 sm:text-xs dark:text-zinc-400">
+              <p className="mt-1 text-[11px] text-zinc-500 sm:text-xs dark:text-zinc-400">
                 {item.label}
               </p>
             </div>

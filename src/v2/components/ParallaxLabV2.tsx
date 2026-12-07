@@ -198,7 +198,7 @@ export function ParallaxLabV2() {
                 </span>
               </div>
               <p className="mt-1.5 text-xs text-zinc-500 dark:text-zinc-400">
-                Seu cliente abre o site no celular sem espera e sem travamentos.
+                Seu cliente abre o site no computador ou no celular sem espera e sem travamentos.
               </p>
             </motion.div>
 
@@ -226,7 +226,7 @@ export function ParallaxLabV2() {
                 </div>
                 <div className="rounded-lg border border-white/10 bg-white/[0.04] p-2 text-center">
                   <p className="font-semibold text-emerald-400">100%</p>
-                  <p className="text-zinc-400">Mobile</p>
+                  <p className="text-zinc-400">Responsivo</p>
                 </div>
                 <div className="rounded-lg border border-white/10 bg-white/[0.04] p-2 text-center">
                   <p className="font-semibold text-white">24/7</p>
@@ -277,7 +277,7 @@ export function ParallaxLabV2() {
                   Velocidade de Carregamento
                 </h3>
                 <p className="mt-1 text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">
-                  Páginas leves que abrem em menos de 1 segundo no 4G/5G e reduzem a
+                  Páginas leves que abrem em menos de 1 segundo em qualquer tela e reduzem a
                   desistência de visitantes.
                 </p>
                 <div className="mt-4 flex items-center justify-between border-t border-zinc-100 pt-3 font-mono text-[11px] dark:border-white/[0.07]">
@@ -340,7 +340,7 @@ export function ParallaxLabV2() {
                 <div className="mt-6 space-y-2.5 font-mono text-[11px]">
                   {[
                     { k: 'Primeira Impressão', v: 'Alto Padrão' },
-                    { k: 'Uso no Celular', v: '100% Adaptado' },
+                    { k: 'Desktop & Mobile', v: '100% Adaptado' },
                     { k: 'Canal Direto', v: 'WhatsApp 1-Clique' },
                   ].map((row) => (
                     <div

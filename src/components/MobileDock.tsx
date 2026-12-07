@@ -7,7 +7,7 @@ import {
   MessageCircle,
   Sparkles,
 } from 'lucide-react';
-import { PROFILE } from '../data/portfolio';
+import { PROFILE_V2 } from '../v2/data/portfolioV2';
 import { SPRING_LAYOUT } from '../lib/motion';
 
 interface MobileDockProps {
@@ -17,10 +17,10 @@ interface MobileDockProps {
 
 const DOCK_ITEMS = [
   { id: 'hero', label: 'Início', icon: Home },
-  { id: 'expertise', label: 'Skills', icon: Layers },
+  { id: 'expertise', label: 'Serviços', icon: Layers },
   { id: 'projects', label: 'Projetos', icon: Briefcase },
-  { id: 'lab', label: 'Lab', icon: Sparkles },
-  { id: 'stack', label: 'Stack', icon: Cpu },
+  { id: 'lab', label: 'Visual', icon: Sparkles },
+  { id: 'stack', label: 'Extras', icon: Cpu },
 ] as const;
 
 export function MobileDock({ activeSection, onNavigate }: MobileDockProps) {
@@ -61,7 +61,7 @@ export function MobileDock({ activeSection, onNavigate }: MobileDockProps) {
         <div className="mx-0.5 h-7 w-px bg-zinc-200 dark:bg-white/10" />
 
         <a
-          href={PROFILE.whatsappUrl}
+          href={PROFILE_V2.whatsappUrl}
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Conversar no WhatsApp"

@@ -37,17 +37,17 @@ export const PROJECTS_V2: ProjectItemV2[] = [
     featured: true,
     badgeLabel: 'Projeto em Destaque',
     summary:
-      'Presença digital editorial e página de conversão desenvolvidas para posicionar a clínica no segmento premium e transformar visitas pelo celular em avaliações agendadas.',
+      'Presença digital editorial e página de conversão desenvolvidas para posicionar a clínica no segmento premium e transformar visitas no computador e no celular em avaliações agendadas.',
     challenge:
-      'Transmitir sofisticação clínica, confiança e autoridade estética já nos primeiros segundos, tornando o agendamento pelo celular simples, rápido e sem barreiras.',
+      'Transmitir sofisticação clínica, confiança e autoridade estética já nos primeiros segundos, tornando o agendamento simples, rápido e sem barreiras em qualquer tela.',
     solution:
-      'Design editorial exclusivo com hierarquia visual clara, leitura confortável em qualquer tela, transições suaves e chamadas estratégicas conectadas diretamente ao WhatsApp da clínica.',
-    tags: ['Clínica Premium', 'Alta Conversão', 'Mobile-First', 'Agendamento Rápido'],
+      'Design editorial exclusivo com hierarquia visual clara, leitura confortável em monitores e celulares, transições suaves e chamadas estratégicas conectadas diretamente ao WhatsApp da clínica.',
+    tags: ['Clínica Premium', 'Alta Conversão', 'Desktop & Mobile', 'Agendamento Rápido'],
     liveUrl: 'https://aura-odontologia-chi.vercel.app',
     metrics: [
       { label: 'Posicionamento', value: 'Editorial' },
       { label: 'Fluidez Visual', value: 'Instantânea' },
-      { label: 'Celular', value: '100% Adaptado' },
+      { label: 'Responsivo', value: 'Desktop & Mobile' },
     ],
   },
   {
@@ -62,13 +62,13 @@ export const PROJECTS_V2: ProjectItemV2[] = [
     summary:
       'Criação completa da presença digital da instituição, priorizando acolhimento, confiança imediata para familiares, facilidade de leitura e agendamento rápido de visitas.',
     challenge:
-      'Familiares que buscam acolhimento para idosos precisam encontrar informações sobre estrutura, cuidados e canais de visitação com rapidez, clareza e total segurança pelo celular.',
+      'Familiares que buscam acolhimento para idosos precisam encontrar informações sobre estrutura, cuidados e canais de visitação com rapidez, clareza e total segurança em qualquer dispositivo.',
     solution:
-      'Interface acolhedora e objetiva com alto contraste de leitura, navegação intuitiva, carregamento ultrarrápido e contato direto via WhatsApp para agendar visitas presenciais.',
-    tags: ['Institucional', 'Confiança & Clareza', 'Acessibilidade', 'Mobile-First'],
+      'Interface acolhedora e objetiva com alto contraste de leitura, navegação intuitiva em computador e celular, carregamento ultrarrápido e contato direto via WhatsApp para agendar visitas.',
+    tags: ['Institucional', 'Confiança & Clareza', 'Acessibilidade', 'Desktop & Mobile'],
     liveUrl: 'https://bemviver-livid.vercel.app/',
     metrics: [
-      { label: 'Mobile-First', value: '100%' },
+      { label: 'Responsivo', value: 'Desktop & Mobile' },
       { label: 'Acessibilidade', value: 'Alto Contraste' },
       { label: 'Abertura', value: '< 1.2s' },
     ],
